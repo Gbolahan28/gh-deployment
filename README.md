@@ -5,7 +5,7 @@ A minimal CI/CD project that automatically deploys a static website to **GitHub 
 ## Live site
 
 ```
-https://<your-username>.github.io/gh-deployment-workflow/
+https://Gbolahan28.github.io/gh-deployment-workflow/
 ```
 
 ---
