@@ -84,4 +84,4 @@ Push to main  ──►  index.html changed?
 
 ## Project Url
 
-Sample log file sourced from the [roadmap.sh DevOps projects] https://roadmap.sh/projects/nginx-log-analyser.
+Sample log file sourced from the [roadmap.sh DevOps projects] https://roadmap.sh/projects/github-actions-deployment-workflow.
